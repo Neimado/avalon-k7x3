@@ -88,14 +88,15 @@
     }
     AV.partager = (o) => {
         const fin = (blob) => {
-            const f = new File([blob], `${o.fichier || 'avalon'}.png`, { type: 'image/png' });
-            if (navigator.canShare && navigator.canShare({ files: [f] })) { navigator.share({ files: [f], title: o.titre }).catch(() => {}); return; }
-            const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = f.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+            const nom = `${o.fichier || 'avalon'}.png`;
+            if (AV.telecharger) AV.telecharger(blob, nom);
+            else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nom; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
         };
         const essayer = (logo) => { try { composer(o, logo).toBlob(b => b && fin(b)); return true; } catch (e) { return false; } };
         const img = new Image();
         img.onload = () => { if (!essayer(img)) essayer(null); };
         img.onerror = () => essayer(null);
-        img.src = 'logo.png';
+        const pret = (document.fonts && document.fonts.load) ? Promise.race([Promise.all(['700 44px Cinzel', '600 30px Inter', '700 20px Inter'].map(f => document.fonts.load(f).catch(() => {}))), new Promise(r => setTimeout(r, 1500))]) : Promise.resolve();
+        pret.then(() => { img.src = 'logo.png'; });
     };
 })();
