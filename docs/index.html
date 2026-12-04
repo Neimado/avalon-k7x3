@@ -65,6 +65,7 @@
             <p class="empty" id="st-aucun" hidden>Pas encore assez de relevés de rang pour un rapport.</p>
             <div id="st-contenu">
                 <header class="hero small"><h1>Rapport de Bataille</h1><p class="subtitle" id="st-titre">-</p><p class="last-update" id="st-sub"></p></header>
+                <div class="range-group centered rap-switch"><a class="range-btn active" href="#stats">Semaine</a><a class="range-btn" href="#stats/mois">Mois</a></div>
                 <div class="pager"><a id="st-prev" href="#">&lsaquo; Semaine précédente</a><a id="st-next" href="#">Semaine suivante &rsaquo;</a></div>
                 <div class="actions"><button class="btn" id="st-share"><i class="fa-solid fa-download"></i> Télécharger l'image</button></div>
                 <div class="panel" id="st-podium-wrap"><h2 class="panel-title">Podium de la semaine</h2><div class="podium" id="st-podium"></div></div>
@@ -75,6 +76,28 @@
                 <div class="panel"><h2 class="panel-title">Détail par chevalier</h2>
                     <table class="history-table"><thead><tr><th>Chevalier</th><th>Rang</th><th>Mouvement</th></tr></thead><tbody id="st-table"></tbody></table></div>
                 <div class="panel"><h2 class="panel-title">Archives hebdomadaires</h2><p class="panel-hint">Le résumé de chaque semaine passée.</p><div id="st-archive"></div></div>
+                <p class="empty chart-note" hidden>Les graphiques ont besoin d'une connexion internet pour s'afficher.</p>
+            </div>
+        </section>
+
+
+        <!-- RAPPORT DE BATAILLE : vue mensuelle -->
+        <section id="page-stats-mois" class="page-section">
+            <p class="empty" id="sm-aucun" hidden>Pas encore assez de relevés de rang pour un rapport mensuel.</p>
+            <div id="sm-contenu">
+                <header class="hero small"><h1>Rapport de Bataille</h1><p class="subtitle" id="sm-titre">-</p><p class="last-update" id="sm-sub"></p></header>
+                <div class="range-group centered rap-switch"><a class="range-btn" href="#stats">Semaine</a><a class="range-btn active" href="#stats/mois">Mois</a></div>
+                <div class="pager"><a id="sm-prev" href="#">&lsaquo; Mois précédent</a><a id="sm-next" href="#">Mois suivant &rsaquo;</a></div>
+                <div class="actions"><button class="btn" id="sm-share"><i class="fa-solid fa-download"></i> Télécharger l'image</button></div>
+                <div class="panel" id="sm-podium-wrap"><h2 class="panel-title">Podium du mois</h2><div class="podium" id="sm-podium"></div></div>
+                <div class="stats-grid" id="sm-cards"></div>
+                <div class="panel"><h2 class="panel-title">Évolution des rangs</h2>
+                    <p class="panel-hint">Survole un point (ou touche-le) pour voir le rang de la semaine. Plus la ligne monte, meilleur est le rang.</p>
+                    <div class="chart-container tall" id="sm-wrapper"><canvas id="sm-chart"></canvas></div></div>
+                <div class="panel"><h2 class="panel-title">Tableau du mois</h2>
+                    <div class="table-scroll"><table class="history-table mois-table"><thead id="sm-thead"></thead><tbody id="sm-tbody"></tbody></table></div>
+                    <p class="panel-hint">Rang mondial à la fin de chaque semaine. La flèche verte indique les places gagnées depuis la semaine d'avant.</p></div>
+                <div class="panel"><h2 class="panel-title">Archives mensuelles</h2><p class="panel-hint">Le résumé de chaque mois.</p><div id="sm-archive"></div></div>
                 <p class="empty chart-note" hidden>Les graphiques ont besoin d'une connexion internet pour s'afficher.</p>
             </div>
         </section>
@@ -203,6 +226,7 @@
     <script src="profil.js"></script>
     <script src="mois.js"></script>
     <script src="duel.js"></script>
+    <script src="rapport-mois.js"></script>
     <script src="guilde.js"></script>
     <script src="guide-tech-1.js"></script>
     <script src="guide-tech-2.js"></script>

@@ -118,7 +118,8 @@
     });
     if (semainesArch.length) AV.archive($('st-archive'), semainesArch, 'Rechercher une semaine...');
 
-    AV.routes.stats = ([S]) => {
+    AV.routes.stats = ([S, M]) => {
+        if (S === 'mois' && AV.rapportMois) return AV.rapportMois(M);
         const cible = dimanches.includes(S) ? S : (Sref || dimanches[dimanches.length - 1]);
         const vide = !cible;
         $('st-contenu').hidden = vide; $('st-aucun').hidden = !vide;

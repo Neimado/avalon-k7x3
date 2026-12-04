@@ -65,8 +65,9 @@
 
     // ---------- Image à partager (Discord, etc.) ----------
     function composer(o, logo) {
-        const W = 1080, src = AV.$(o.canvasId), r = src ? 1000 / src.width : 0, hGraph = src ? Math.round(src.height * r) : 0;
-        const c = document.createElement('canvas'); c.width = W; c.height = 330 + hGraph + 70;
+        const W = 1080, src = o.canvas || AV.$(o.canvasId), r = src ? 1000 / src.width : 0, hGraph = src ? Math.round(src.height * r) : 0;
+        const T = o.tableau, hT = T ? 70 + T.lignes.length * 38 : 0;
+        const c = document.createElement('canvas'); c.width = W; c.height = 330 + hGraph + hT + 70;
         const x = c.getContext('2d');
         const g = x.createLinearGradient(0, 0, 0, c.height); g.addColorStop(0, '#1c1c24'); g.addColorStop(1, '#09090b');
         x.fillStyle = g; x.fillRect(0, 0, W, c.height);
@@ -83,6 +84,22 @@
             x.fillStyle = '#fff'; x.font = '700 20px Inter, sans-serif'; x.fillText(t.v, tx + tw / 2, 303, tw - 16);
         });
         if (src) x.drawImage(src, 40, 330, 1000, hGraph);
+        if (T) {
+            const y0 = 330 + hGraph + 20, n = T.entetes.length, w0 = 230, wc = (1000 - w0) / (n - 1), vert = (window.AVTHEME || {}).up || '#10b981', or = (window.AVTHEME || {}).gold || '#e5c07b';
+            x.textBaseline = 'middle'; x.font = '600 15px Inter, sans-serif'; x.fillStyle = '#94a3b8';
+            T.entetes.forEach((e, k) => { x.textAlign = k ? 'center' : 'left'; x.fillText(e, k ? 40 + w0 + (k - 0.5) * wc : 54, y0 + 20, k ? wc - 8 : w0 - 20); });
+            T.lignes.forEach((l, i) => {
+                const y = y0 + 44 + i * 38; x.fillStyle = i % 2 ? 'rgba(255,255,255,0.03)' : 'rgba(255,255,255,0.06)'; x.fillRect(40, y, 1000, 34);
+                l.forEach((cel, k) => {
+                    const o2 = typeof cel === 'object' ? cel : { t: cel }, cx = k ? 40 + w0 + (k - 0.5) * wc : 54;
+                    if (o2.up && !o2.or) { x.fillStyle = 'rgba(16,185,129,0.18)'; x.fillRect(40 + w0 + (k - 1) * wc + 2, y + 2, wc - 4, 30); }
+                    x.textAlign = k ? 'center' : 'left'; x.font = (k === 0 || o2.or ? '700 ' : '500 ') + '18px Inter, sans-serif';
+                    x.fillStyle = o2.or ? (o2.up ? vert : or) : o2.up ? vert : k ? '#e2e8f0' : '#fff';
+                    x.fillText(o2.t, cx, y + 18, k ? wc - 8 : w0 - 20);
+                });
+            });
+            x.textBaseline = 'alphabetic';
+        }
         x.fillStyle = '#64748b'; x.font = '400 16px Inter, sans-serif'; x.fillText('Serveur Leveling Fitness', W / 2, c.height - 28);
         return c;
     }

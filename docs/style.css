@@ -907,3 +907,26 @@ html[data-theme]:not([data-theme="classique"]):not([data-theme="hiver"]):not([da
 html[data-theme]:not([data-theme="classique"]):not([data-theme="hiver"]):not([data-theme="printemps"]):not([data-theme="ete"]):not([data-theme="automne"]) { --panel-bg: var(--panel-solid); }
 html[data-theme]:not([data-theme="classique"]) #cl-periode, html[data-theme]:not([data-theme="classique"]) .table-head, html[data-theme]:not([data-theme="classique"]) th { text-shadow: 0 1px 8px rgba(0,0,0,0.9), 0 0 3px rgba(0,0,0,0.7); }
 html[data-theme]:not([data-theme="classique"]) #cl-periode { color: #cbd5e1; }
+
+/* ---------- Rapport mensuel ---------- */
+.rap-switch { margin: 0 0 1.2rem; }
+.chart-container.tall { height: 440px; }
+.table-scroll { overflow-x: auto; margin-top: 1rem; -webkit-overflow-scrolling: touch; }
+.mois-table { min-width: 100%; border-collapse: separate; border-spacing: 0 4px; table-layout: auto !important; }
+.mois-table th { text-align: center; white-space: nowrap; padding: 0.5rem 0.4rem; }
+.mois-table th small { display: block; font-weight: 400; color: #64748b; font-size: 0.72rem; text-transform: none; letter-spacing: 0; }
+.mois-table td { text-align: center; padding: 0.65rem 0.5rem; background: rgba(255,255,255,0.03); border-bottom: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.mois-table td:first-child, .mois-table th:first-child { text-align: left; position: sticky; left: 0; z-index: 1; padding-left: 0.8rem; }
+.mois-table td:first-child { background: var(--panel-solid, #16161c); border-radius: 10px 0 0 10px; font-weight: 600; }
+.mois-table td:last-child { border-radius: 0 10px 10px 0; }
+.mois-table td.up { background: rgba(var(--up-rgb), 0.14); color: var(--up-color); font-weight: 600; }
+.mois-table td.up i { font-size: 0.7rem; margin-right: 3px; }
+.mois-table td.vide { color: #475569; }
+.mois-table td.bilan { font-weight: 700; color: var(--gold); }
+.mois-table td.bilan.plus { color: var(--up-color); }
+.mois-table a { color: inherit; text-decoration: none; }
+@media (max-width: 760px) {
+    .chart-container.tall { height: 380px; }
+    .mois-table { table-layout: auto !important; font-size: 0.85rem; }
+    .mois-table td { padding: 0.55rem 0.4rem; }
+}
