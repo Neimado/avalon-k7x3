@@ -37,6 +37,7 @@ SAUT_SUSPECT = 150          # un saut de rang de plus de 150 places est signale 
 ALIAS = {
     'labete': 'BeteDuGevandan',
     'zounnllin': 'Zounnlin',
+    'rayanne': 'Senka',
 }
 
 TYPES = {
