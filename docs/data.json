@@ -1,6 +1,6 @@
 {
- "derniere_mise_a_jour": "2026-12-09 22:08",
- "reference": "2026-12-06",
+ "derniere_mise_a_jour": "2026-12-22 13:15",
+ "reference": "2026-12-20",
  "joueurs": [
   {
    "pseudo": "Aeryen",
@@ -19,7 +19,7 @@
   {
    "pseudo": "BeteDuGevandan",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-07",
    "historique": [
     {
      "date": "2026-10-04",
@@ -36,6 +36,10 @@
     {
      "date": "2026-10-25",
      "rang": 174
+    },
+    {
+     "date": "2026-12-07",
+     "rang": 219
     }
    ],
    "xp": {
@@ -133,7 +137,7 @@
   {
    "pseudo": "Hayasa",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-20",
    "historique": [
     {
      "date": "2026-09-29",
@@ -162,6 +166,18 @@
     {
      "date": "2026-11-10",
      "rang": 243
+    },
+    {
+     "date": "2026-12-07",
+     "rang": 202
+    },
+    {
+     "date": "2026-12-13",
+     "rang": 202
+    },
+    {
+     "date": "2026-12-20",
+     "rang": 198
     }
    ],
    "xp": {
@@ -295,7 +311,7 @@
   {
    "pseudo": "Ken",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-13",
    "historique": [
     {
      "date": "2026-09-29",
@@ -320,6 +336,10 @@
     {
      "date": "2026-11-01",
      "rang": 67
+    },
+    {
+     "date": "2026-12-13",
+     "rang": 89
     }
    ],
    "xp": {
@@ -369,7 +389,7 @@
   {
    "pseudo": "Lukaz",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-20",
    "historique": [
     {
      "date": "2026-09-29",
@@ -394,6 +414,18 @@
     {
      "date": "2026-11-01",
      "rang": 215
+    },
+    {
+     "date": "2026-12-07",
+     "rang": 220
+    },
+    {
+     "date": "2026-12-13",
+     "rang": 217
+    },
+    {
+     "date": "2026-12-20",
+     "rang": 221
     }
    ],
    "xp": {
@@ -469,7 +501,7 @@
   },
   {
    "pseudo": "Mk666",
-   "actif": true,
+   "actif": false,
    "derniere_activite": "2026-11-22",
    "historique": [],
    "xp": {
@@ -505,7 +537,7 @@
   {
    "pseudo": "Neimado",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-20",
    "historique": [
     {
      "date": "2026-10-12",
@@ -522,6 +554,18 @@
     {
      "date": "2026-11-10",
      "rang": 145
+    },
+    {
+     "date": "2026-12-07",
+     "rang": 105
+    },
+    {
+     "date": "2026-12-13",
+     "rang": 100
+    },
+    {
+     "date": "2026-12-20",
+     "rang": 99
     }
    ],
    "xp": {
@@ -638,7 +682,7 @@
   },
   {
    "pseudo": "Ryooups",
-   "actif": true,
+   "actif": false,
    "derniere_activite": "2026-11-22",
    "historique": [],
    "xp": {
@@ -710,7 +754,7 @@
   {
    "pseudo": "Shin",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-08",
    "historique": [
     {
      "date": "2026-09-29",
@@ -731,6 +775,10 @@
     {
      "date": "2026-10-25",
      "rang": 1
+    },
+    {
+     "date": "2026-12-08",
+     "rang": 3
     }
    ],
    "xp": {
@@ -905,7 +953,7 @@
   {
    "pseudo": "Titou",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-13",
    "historique": [
     {
      "date": "2026-10-18",
@@ -918,6 +966,14 @@
     {
      "date": "2026-11-01",
      "rang": 65
+    },
+    {
+     "date": "2026-12-07",
+     "rang": 55
+    },
+    {
+     "date": "2026-12-13",
+     "rang": 55
     }
    ],
    "xp": {
@@ -942,7 +998,7 @@
   {
    "pseudo": "Tylou",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-20",
    "historique": [
     {
      "date": "2026-09-29",
@@ -971,6 +1027,18 @@
     {
      "date": "2026-11-10",
      "rang": 79
+    },
+    {
+     "date": "2026-12-07",
+     "rang": 90
+    },
+    {
+     "date": "2026-12-13",
+     "rang": 95
+    },
+    {
+     "date": "2026-12-20",
+     "rang": 103
     }
    ],
    "xp": {
@@ -1081,7 +1149,7 @@
   {
    "pseudo": "Zounnlin",
    "actif": true,
-   "derniere_activite": "2026-12-06",
+   "derniere_activite": "2026-12-20",
    "historique": [
     {
      "date": "2026-09-29",
@@ -1102,6 +1170,18 @@
     {
      "date": "2026-11-01",
      "rang": 398
+    },
+    {
+     "date": "2026-12-07",
+     "rang": 343
+    },
+    {
+     "date": "2026-12-13",
+     "rang": 332
+    },
+    {
+     "date": "2026-12-20",
+     "rang": 315
     }
    ],
    "xp": {
